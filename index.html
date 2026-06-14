@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alex Mercer — UI/UX Designer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="theme-dark">
+
+  <!-- Cursor Aura -->
+  <div class="cursor-aura" id="cursorAura"></div>
+
+  <!-- ═══════════════════════════════════════
+       NAVBAR
+  ═══════════════════════════════════════ -->
+  <nav class="navbar" id="navbar">
+    <a href="#home" class="navbar__logo">
+      <span class="logo-bracket">[</span>AM<span class="logo-bracket">]</span>
+    </a>
+
+    <ul class="navbar__links" id="navLinks">
+      <li><a href="#home"     class="navbar__link navbar__link--active" data-section="home">Home</a></li>
+      <li><a href="#about"    class="navbar__link" data-section="about">About</a></li>
+      <li><a href="#services" class="navbar__link" data-section="services">Services</a></li>
+      <li><a href="#skills"   class="navbar__link" data-section="skills">Skills</a></li>
+      <li><a href="#projects" class="navbar__link" data-section="projects">Projects</a></li>
+      <li><a href="#contact"  class="navbar__link" data-section="contact">Contact</a></li>
+    </ul>
+
+    <div class="navbar__actions">
+      <button class="navbar__toggle-theme" id="themeToggle" aria-label="Toggle theme">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+      </button>
+      <button class="navbar__toggle" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="navbar__menu" id="mobileMenu">
+    <ul>
+      <li><a href="#home"     class="navbar__link" onclick="closeMobileMenu()">Home</a></li>
+      <li><a href="#about"    class="navbar__link" onclick="closeMobileMenu()">About</a></li>
+      <li><a href="#services" class="navbar__link" onclick="closeMobileMenu()">Services</a></li>
+      <li><a href="#skills"   class="navbar__link" onclick="closeMobileMenu()">Skills</a></li>
+      <li><a href="#projects" class="navbar__link" onclick="closeMobileMenu()">Projects</a></li>
+      <li><a href="#contact"  class="navbar__link" onclick="closeMobileMenu()">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- ═══════════════════════════════════════
+       HERO
+  ═══════════════════════════════════════ -->
+  <section class="hero" id="home">
+    <div class="hero__bg-grid"></div>
+    <div class="hero__orb hero__orb--1"></div>
+    <div class="hero__orb hero__orb--2"></div>
+
+    <div class="hero__content">
+      <div class="hero__eyebrow">
+        <span class="hero__dot"></span>
+        Available for freelance
+      </div>
+
+      <h1 class="hero__title">
+        I design clean,<br />
+        <span class="hero__title-accent">modern</span> web<br />
+        experiences.
+      </h1>
+
+      <p class="hero__subtitle">
+        Specialising in&nbsp;
+        <span class="hero__typing" id="typingEl"></span>
+        <span class="hero__cursor">|</span>
+      </p>
+
+      <p class="hero__description">
+        UI/UX Designer with 5+ years turning complex problems into<br class="desktop-break" />
+        elegant, user‑centred digital products.
+      </p>
+
+      <div class="hero__buttons">
+        <a href="#projects" class="btn btn--primary">View My Projects</a>
+        <a href="#" class="btn btn--ghost" download>Download CV</a>
+      </div>
+    </div>
+
+    <div class="hero__visual">
+      <div class="hero__card-stack">
+        <div class="hero__card hero__card--back"></div>
+        <div class="hero__card hero__card--mid"></div>
+        <div class="hero__card hero__card--front">
+          <div class="mockup-bar">
+            <span class="mockup-dot red"></span>
+            <span class="mockup-dot yellow"></span>
+            <span class="mockup-dot green"></span>
+          </div>
+          <div class="mockup-content">
+            <div class="mockup-line long"></div>
+            <div class="mockup-line short"></div>
+            <div class="mockup-rect"></div>
+            <div class="mockup-line med"></div>
+            <div class="mockup-line short"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       ABOUT
+  ═══════════════════════════════════════ -->
+  <section class="about section" id="about">
+    <div class="section__label container">Who am I?</div>
+    <div class="section__title container">About Me</div>
+
+    <div class="about__inner container">
+      <div class="about__image-wrap">
+        <div class="about__image-bg"></div>
+        <div class="about__image">
+          <div class="about__avatar">
+            <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="100" cy="75" r="40" fill="var(--accent-color)" opacity="0.3"/>
+              <circle cx="100" cy="75" r="28" fill="var(--accent-color)" opacity="0.6"/>
+              <ellipse cx="100" cy="165" rx="55" ry="35" fill="var(--accent-color)" opacity="0.3"/>
+              <ellipse cx="100" cy="155" rx="40" ry="28" fill="var(--accent-color)" opacity="0.5"/>
+            </svg>
+          </div>
+        </div>
+        <div class="about__badge">
+          <span class="about__badge-num">5+</span>
+          <span class="about__badge-text">Years<br/>Experience</span>
+        </div>
+      </div>
+
+      <div class="about__content">
+        <h2 class="section__title">Crafting pixels with <span class="accent">purpose.</span></h2>
+        <p class="about__bio">
+          Hey, I'm Alex — a UI/UX designer based in Sydney, Australia. I obsess over the intersection of aesthetics and function, creating digital experiences that feel intuitive and look stunning.
+        </p>
+        <p class="about__bio">
+          My work spans SaaS platforms, mobile apps, and brand identities. I collaborate closely with founders, product teams, and developers to ship work that actually lands.
+        </p>
+
+        <div class="about__tools">
+          <span class="about__tools-label">Tools I use</span>
+          <div class="about__tools-row">
+            <span class="about__tool">Figma</span>
+            <span class="about__tool">Photoshop</span>
+            <span class="about__tool">Illustrator</span>
+            <span class="about__tool">Webflow</span>
+            <span class="about__tool">Framer</span>
+          </div>
+        </div>
+
+        <a href="#" class="btn btn--primary" download>Download CV / Resume</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       SERVICES
+  ═══════════════════════════════════════ -->
+  <section class="services section" id="services">
+    <div class="container">
+      <div class="section__label">What I offer</div>
+      <h2 class="section__title">Services</h2>
+
+      <div class="services__grid">
+
+        <div class="service-card">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="4" y="8" width="32" height="22" rx="3" stroke="currentColor" stroke-width="1.8"/>
+              <line x1="4" y1="14" x2="36" y2="14" stroke="currentColor" stroke-width="1.8"/>
+              <circle cx="8" cy="11" r="1.2" fill="currentColor"/>
+              <circle cx="12" cy="11" r="1.2" fill="currentColor"/>
+              <circle cx="16" cy="11" r="1.2" fill="currentColor"/>
+              <rect x="13" y="30" width="14" height="3" rx="1" stroke="currentColor" stroke-width="1.6"/>
+              <line x1="8" y1="33" x2="32" y2="33" stroke="currentColor" stroke-width="1.6"/>
+            </svg>
+          </div>
+          <h3 class="service-card__title">Website UI Design</h3>
+          <p class="service-card__text">Pixel-perfect web interfaces that balance visual hierarchy, brand identity, and delightful micro-interactions.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="4" y="10" width="32" height="20" rx="3" stroke="currentColor" stroke-width="1.8"/>
+              <line x1="4" y1="16" x2="36" y2="16" stroke="currentColor" stroke-width="1.8"/>
+              <rect x="8" y="19" width="10" height="7" rx="1.5" fill="currentColor" opacity="0.3"/>
+              <rect x="22" y="19" width="10" height="3" rx="1" fill="currentColor" opacity="0.4"/>
+              <rect x="22" y="24" width="6" height="2" rx="1" fill="currentColor" opacity="0.3"/>
+            </svg>
+          </div>
+          <h3 class="service-card__title">Landing Page Design</h3>
+          <p class="service-card__text">High-converting landing pages crafted to tell a story, build trust, and drive the action that matters most.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="3" y="6" width="34" height="24" rx="3" stroke="currentColor" stroke-width="1.8"/>
+              <rect x="7" y="10" width="8" height="14" rx="1.5" fill="currentColor" opacity="0.25"/>
+              <rect x="18" y="10" width="15" height="6" rx="1.5" fill="currentColor" opacity="0.25"/>
+              <rect x="18" y="18" width="7" height="6" rx="1.5" fill="currentColor" opacity="0.25"/>
+              <rect x="27" y="18" width="6" height="6" rx="1.5" fill="currentColor" opacity="0.25"/>
+              <line x1="3" y1="34" x2="37" y2="34" stroke="currentColor" stroke-width="1.8"/>
+            </svg>
+          </div>
+          <h3 class="service-card__title">Dashboard & SaaS UI</h3>
+          <p class="service-card__text">Complex data made intuitive. I design dashboards and SaaS interfaces that users actually enjoy navigating.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="12" y="4" width="16" height="30" rx="3" stroke="currentColor" stroke-width="1.8"/>
+              <line x1="12" y1="10" x2="28" y2="10" stroke="currentColor" stroke-width="1.6"/>
+              <line x1="12" y1="28" x2="28" y2="28" stroke="currentColor" stroke-width="1.6"/>
+              <circle cx="20" cy="32" r="1.5" fill="currentColor" opacity="0.5"/>
+              <rect x="16" y="13" width="8" height="12" rx="1.5" fill="currentColor" opacity="0.2"/>
+            </svg>
+          </div>
+          <h3 class="service-card__title">Mobile App UI</h3>
+          <p class="service-card__text">Thumb-friendly, gesture-aware mobile interfaces for iOS and Android that feel native and polished.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="10" cy="10" r="4" stroke="currentColor" stroke-width="1.8"/>
+              <circle cx="30" cy="10" r="4" stroke="currentColor" stroke-width="1.8"/>
+              <circle cx="10" cy="30" r="4" stroke="currentColor" stroke-width="1.8"/>
+              <circle cx="30" cy="30" r="4" stroke="currentColor" stroke-width="1.8"/>
+              <line x1="14" y1="10" x2="26" y2="10" stroke="currentColor" stroke-width="1.6"/>
+              <line x1="10" y1="14" x2="10" y2="26" stroke="currentColor" stroke-width="1.6"/>
+              <line x1="30" y1="14" x2="30" y2="26" stroke="currentColor" stroke-width="1.6"/>
+              <line x1="14" y1="30" x2="26" y2="30" stroke="currentColor" stroke-width="1.6"/>
+            </svg>
+          </div>
+          <h3 class="service-card__title">Design Systems</h3>
+          <p class="service-card__text">Scalable component libraries and token-based systems that keep your product consistent across every screen.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="4" y="8" width="14" height="10" rx="2" stroke="currentColor" stroke-width="1.8"/>
+              <rect x="22" y="8" width="14" height="10" rx="2" stroke="currentColor" stroke-width="1.8"/>
+              <rect x="4" y="24" width="14" height="10" rx="2" stroke="currentColor" stroke-width="1.8"/>
+              <rect x="22" y="24" width="14" height="10" rx="2" stroke="currentColor" stroke-width="1.8"/>
+              <line x1="18" y1="13" x2="22" y2="13" stroke="currentColor" stroke-width="1.6" marker-end="url(#arrow)"/>
+              <line x1="18" y1="29" x2="22" y2="29" stroke="currentColor" stroke-width="1.6"/>
+              <line x1="11" y1="18" x2="11" y2="24" stroke="currentColor" stroke-width="1.6"/>
+              <line x1="29" y1="18" x2="29" y2="24" stroke="currentColor" stroke-width="1.6"/>
+            </svg>
+          </div>
+          <h3 class="service-card__title">Prototyping & User Flows</h3>
+          <p class="service-card__text">Interactive prototypes and detailed user flows that validate ideas before a single line of code is written.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       SKILLS
+  ═══════════════════════════════════════ -->
+  <section class="skills section" id="skills">
+    <div class="container">
+      <div class="section__label">My toolkit</div>
+      <h2 class="section__title">Skills & Tools</h2>
+
+      <div class="skills__grid">
+        <div class="skills__column">
+          <h3 class="skills__col-title">Design Tools</h3>
+          <div class="skills__tools">
+            <div class="skills__tool">
+              <span class="skills__tool-name">Figma</span>
+              <div class="skills__bar-wrap"><div class="skills__bar" data-pct="95"></div></div>
+              <span class="skills__pct">95%</span>
+            </div>
+            <div class="skills__tool">
+              <span class="skills__tool-name">Photoshop</span>
+              <div class="skills__bar-wrap"><div class="skills__bar" data-pct="85"></div></div>
+              <span class="skills__pct">85%</span>
+            </div>
+            <div class="skills__tool">
+              <span class="skills__tool-name">Illustrator</span>
+              <div class="skills__bar-wrap"><div class="skills__bar" data-pct="80"></div></div>
+              <span class="skills__pct">80%</span>
+            </div>
+            <div class="skills__tool">
+              <span class="skills__tool-name">Webflow</span>
+              <div class="skills__bar-wrap"><div class="skills__bar" data-pct="75"></div></div>
+              <span class="skills__pct">75%</span>
+            </div>
+            <div class="skills__tool">
+              <span class="skills__tool-name">Framer</span>
+              <div class="skills__bar-wrap"><div class="skills__bar" data-pct="70"></div></div>
+              <span class="skills__pct">70%</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="skills__column">
+          <h3 class="skills__col-title">Design Skills</h3>
+          <div class="skills__design">
+            <div class="skills__item">
+              <div class="skills__item-icon">
+                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="16" height="12" rx="2"/><path d="M6 16h8"/></svg>
+              </div>
+              <div>
+                <div class="skills__item-name">UI Design</div>
+                <div class="skills__item-desc">Visual hierarchy, grids, and component libraries</div>
+              </div>
+            </div>
+            <div class="skills__item">
+              <div class="skills__item-icon">
+                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="10" cy="10" r="7"/><path d="M10 6v4l3 2"/></svg>
+              </div>
+              <div>
+                <div class="skills__item-name">UX Flows</div>
+                <div class="skills__item-desc">User journeys, task analysis, and flow mapping</div>
+              </div>
+            </div>
+            <div class="skills__item">
+              <div class="skills__item-icon">
+                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="7" height="5" rx="1"/><rect x="11" y="2" width="7" height="5" rx="1"/><rect x="2" y="10" width="7" height="5" rx="1"/><rect x="11" y="10" width="7" height="5" rx="1"/></svg>
+              </div>
+              <div>
+                <div class="skills__item-name">Wireframing</div>
+                <div class="skills__item-desc">Lo-fi and hi-fi wireframes for rapid iteration</div>
+              </div>
+            </div>
+            <div class="skills__item">
+              <div class="skills__item-icon">
+                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 10 C 2 6, 6 2, 10 2 S 18 6, 18 10 S 14 18, 10 18 S 2 14, 2 10"/><line x1="2" y1="10" x2="18" y2="10"/><path d="M10 2 Q 14 6, 14 10 Q 14 14, 10 18"/></svg>
+              </div>
+              <div>
+                <div class="skills__item-name">Responsive Layouts</div>
+                <div class="skills__item-desc">Mobile-first, fluid designs across all breakpoints</div>
+              </div>
+            </div>
+            <div class="skills__item">
+              <div class="skills__item-icon">
+                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="5" cy="5" r="2"/><circle cx="15" cy="5" r="2"/><circle cx="5" cy="15" r="2"/><circle cx="15" cy="15" r="2"/><line x1="7" y1="5" x2="13" y2="5"/><line x1="5" y1="7" x2="5" y2="13"/><line x1="15" y1="7" x2="15" y2="13"/><line x1="7" y1="15" x2="13" y2="15"/></svg>
+              </div>
+              <div>
+                <div class="skills__item-name">Design Systems</div>
+                <div class="skills__item-desc">Tokens, components, and documentation standards</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       PROJECTS
+  ═══════════════════════════════════════ -->
+  <section class="projects section" id="projects">
+    <div class="container">
+      <div class="section__label">Selected work</div>
+      <h2 class="section__title">Projects</h2>
+
+      <div class="projects__grid">
+
+        <div class="project-card project-card--featured">
+          <div class="project-card__image">
+            <div class="project-mockup project-mockup--dash">
+              <div class="pm-header"><div class="pm-dot"></div><div class="pm-dot"></div><div class="pm-title"></div></div>
+              <div class="pm-sidebar"></div>
+              <div class="pm-main">
+                <div class="pm-stat"></div><div class="pm-stat"></div><div class="pm-stat"></div>
+                <div class="pm-chart"></div>
+              </div>
+            </div>
+          </div>
+          <div class="project-card__body">
+            <div class="project-card__tags">
+              <span class="tag">Figma</span><span class="tag">SaaS</span><span class="tag">Dashboard</span>
+            </div>
+            <h3 class="project-card__title">FinFlow — SaaS Analytics Dashboard</h3>
+            <p class="project-card__desc">End-to-end design of a financial analytics platform serving 12,000+ users. Reduced task completion time by 34%.</p>
+            <div class="project-card__buttons">
+              <a href="#" class="btn btn--primary btn--sm">View Case Study</a>
+              <a href="#" class="btn btn--ghost btn--sm">View Prototype</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-card__image">
+            <div class="project-mockup project-mockup--mobile">
+              <div class="pm-phone">
+                <div class="pm-notch"></div>
+                <div class="pm-screen">
+                  <div class="pm-app-bar"></div>
+                  <div class="pm-app-img"></div>
+                  <div class="pm-app-row"></div>
+                  <div class="pm-app-row short"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="project-card__body">
+            <div class="project-card__tags">
+              <span class="tag">Mobile</span><span class="tag">iOS</span><span class="tag">Figma</span>
+            </div>
+            <h3 class="project-card__title">Mōve — Fitness Tracking App</h3>
+            <p class="project-card__desc">Designed a full iOS fitness app with gamification mechanics and a custom icon system for 40+ workout categories.</p>
+            <div class="project-card__buttons">
+              <a href="#" class="btn btn--primary btn--sm">View Case Study</a>
+              <a href="#" class="btn btn--ghost btn--sm">View Prototype</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-card__image">
+            <div class="project-mockup project-mockup--landing">
+              <div class="pm-hero-block"></div>
+              <div class="pm-content-row"><div class="pm-content-block"></div><div class="pm-content-block"></div></div>
+              <div class="pm-cta-bar"></div>
+            </div>
+          </div>
+          <div class="project-card__body">
+            <div class="project-card__tags">
+              <span class="tag">Webflow</span><span class="tag">Branding</span><span class="tag">Landing</span>
+            </div>
+            <h3 class="project-card__title">Kova Studio — Brand & Web Identity</h3>
+            <p class="project-card__desc">Full brand identity system and Webflow-built marketing site for a Sydney architecture studio. 2.3× increase in leads.</p>
+            <div class="project-card__buttons">
+              <a href="#" class="btn btn--primary btn--sm">View Case Study</a>
+              <a href="#" class="btn btn--ghost btn--sm">View Prototype</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-card__image">
+            <div class="project-mockup project-mockup--system">
+              <div class="pm-tokens">
+                <div class="pm-token color"></div>
+                <div class="pm-token type"></div>
+                <div class="pm-token space"></div>
+              </div>
+              <div class="pm-components">
+                <div class="pm-comp btn-comp"></div>
+                <div class="pm-comp card-comp"></div>
+                <div class="pm-comp input-comp"></div>
+              </div>
+            </div>
+          </div>
+          <div class="project-card__body">
+            <div class="project-card__tags">
+              <span class="tag">Design System</span><span class="tag">Figma</span><span class="tag">Tokens</span>
+            </div>
+            <h3 class="project-card__title">Nucleus — Design System</h3>
+            <p class="project-card__desc">700+ component design system with auto-layout, variables, and semantic tokens. Used across 3 product teams.</p>
+            <div class="project-card__buttons">
+              <a href="#" class="btn btn--primary btn--sm">View Case Study</a>
+              <a href="#" class="btn btn--ghost btn--sm">View Prototype</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       CONTACT
+  ═══════════════════════════════════════ -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section__label">Get in touch</div>
+      <h2 class="section__title">Let's work together on<br /><span class="accent">your next project.</span></h2>
+
+      <div class="contact__inner">
+        <form class="contact__form" id="contactForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" placeholder="Jane Smith" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" placeholder="jane@example.com" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" placeholder="Project enquiry" />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full">Send Message
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><line x1="4" y1="10" x2="16" y2="10"/><polyline points="12 6 16 10 12 14"/></svg>
+          </button>
+        </form>
+
+        <div class="contact__aside">
+          <p class="contact__tagline">Prefer to reach me directly? Find me on any of these platforms.</p>
+
+          <div class="contact__socials">
+            <a href="mailto:alex@example.com" class="contact__icon" aria-label="Email">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M2 4l10 9 10-9"/></svg>
+              <span>Email</span>
+            </a>
+            <a href="https://linkedin.com" class="contact__icon" aria-label="LinkedIn" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="4"/><path d="M8 11v5M8 8v.01M12 16v-5M12 11a3 3 0 016 0v5"/></svg>
+              <span>LinkedIn</span>
+            </a>
+            <a href="https://instagram.com" class="contact__icon" aria-label="Instagram" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="6"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+              <span>Instagram</span>
+            </a>
+            <a href="https://x.com" class="contact__icon" aria-label="X (Twitter)" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.262 5.634L18.244 2.25zm-1.161 17.52h1.833L7.084 4.126H5.117L17.083 19.77z"/></svg>
+              <span>X (Twitter)</span>
+            </a>
+          </div>
+
+          <div class="contact__availability">
+            <div class="availability-dot"></div>
+            <span>Open to new projects starting July 2025</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <span class="footer__logo"><span class="logo-bracket">[</span>AM<span class="logo-bracket">]</span></span>
+        <span class="footer__copy">© 2025 Alex Mercer. All rights reserved.</span>
+        <a href="#home" class="footer__back">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
